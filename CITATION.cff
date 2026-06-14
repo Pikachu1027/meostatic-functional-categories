@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the associated manuscript."
+title: "From Bodily Consequences to Functional Categories in a Minimal Homeostatic Agent"
+authors:
+  - family-names: "Cui"
+    given-names: "Ke"
+    orcid: "https://orcid.org/0009-0003-3219-3118"
+date-released: "2026-06-14"
+type: software
+repository-code: "https://github.com/"
+abstract: "Reproducibility package for experiments on consequence-based functional category discovery in a minimal homeostatic agent."
+license: "NOASSERTION"
+

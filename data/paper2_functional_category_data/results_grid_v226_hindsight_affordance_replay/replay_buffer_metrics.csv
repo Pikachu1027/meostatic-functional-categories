@@ -1,0 +1,9 @@
+condition,replay_balance_ratio,replay_buffer_size,replay_count_antidote,replay_count_food,replay_count_shelter,replay_count_water,replay_max_count_per_resource,replay_min_count_per_resource,seed,successful_relabel_count
+supervised_full_ceiling,0.0,0,0,0,0,0,0,0,1,0
+random_explore_no_replay,0.8932038834951457,391,101,103,95,92,103,92,1,391
+hindsight_replay_bc,0.8454545454545455,404,100,93,101,110,110,93,1,404
+hindsight_replay_iterative,0.9389067524115756,2413,584,600,607,622,622,584,1,2413
+supervised_full_ceiling,0.0,0,0,0,0,0,0,0,2,0
+random_explore_no_replay,0.7669172932330827,450,103,102,133,112,133,102,2,450
+hindsight_replay_bc,0.875,440,109,105,120,106,120,105,2,440
+hindsight_replay_iterative,0.8184397163120567,2519,584,653,705,577,705,577,2,2519

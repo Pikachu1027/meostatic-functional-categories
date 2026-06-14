@@ -1,0 +1,6 @@
+seed,selected_k,natural_accuracy,interchange_follows_source,interchange_follows_base,random_category_matches_source,n_pairs
+1,4,1.0,1.0,0.0,0.25,12
+2,4,1.0,1.0,0.0,0.08333333333333333,12
+3,4,1.0,1.0,0.0,0.3333333333333333,12
+4,4,1.0,1.0,0.0,0.3333333333333333,12
+5,4,1.0,1.0,0.0,0.08333333333333333,12

@@ -1,0 +1,6 @@
+mode,seed,note
+full,1,memory_worker_no_gradient_training
+full,2,memory_worker_no_gradient_training
+full,3,memory_worker_no_gradient_training
+full,4,memory_worker_no_gradient_training
+full,5,memory_worker_no_gradient_training

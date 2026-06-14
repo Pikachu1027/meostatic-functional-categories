@@ -1,0 +1,4 @@
+true_deficits,n,tracks_true_k_mean,tracks_true_k_sd,alignment_mean,alignment_sd,selected_k_mean,selected_k_sd
+3,5,1.0,0.0,1.0,0.0,3.0,0.0
+4,5,1.0,0.0,1.0,0.0,4.0,0.0
+5,5,1.0,0.0,1.0,0.0,5.0,0.0

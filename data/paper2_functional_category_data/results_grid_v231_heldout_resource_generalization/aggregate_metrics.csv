@@ -1,0 +1,5 @@
+condition,n_seeds,selected_k_values,train_alignment_mean,heldout_assignment_accuracy_mean,heldout_task_success_mean,mixed_task_success_mean,category_shuffle_success_mean,body_blind_success_mean
+consequence_main,5,"[4, 4, 4, 4, 4]",1.0,1.0,1.0,1.0,0.30744,0.24744000000000002
+random_category_control,5,"[4, 4, 4, 4, 4]",1.0,0.4,0.39008000000000004,0.28,0.1848,0.24352000000000001
+shuffled_consequence_control,5,"[4, 4, 4, 4, 4]",1.0,0.3,0.2656,0.33184,0.21248,0.25168
+surface_only_control,5,"[4, 4, 4, 4, 4]",1.0,0.15,0.20343999999999998,0.23096,0.24847999999999998,0.24432
